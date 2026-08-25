@@ -1,4 +1,4 @@
-## Getting Started
+## Getting Started 
 
 [![Stable](https://img.shields.io/badge/docs-stable-blue.svg)](https://ksherbert-hcc.github.io/AbstractDataTypes/)
 [![GitHub Actions CI](https://github.com/ksherbert-hcc/AbstractDataTypes/actions/workflows/CI.yml/badge.svg)](https://github.com/ksherbert-hcc/AbstractDataTypes/actions/workflows/CI.yml?query=branch%3Amain)
